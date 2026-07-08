@@ -1,0 +1,7 @@
+{
+  "name": "สอบนายสิบตำรวจ",
+  "description": "แอปทำข้อสอบตำรวจนายสิบออนไลน์ 150 ข้อ พร้อมระบบจับเวลา 3 ชั่วโมง เฉลยละเอียด และวิเคราะห์จุดอ่อนรายหมวดวิชา",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
